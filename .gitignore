@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+results/
+runs/
+plan*.json
+!examples/*.json
+site.env
+*.env
+!*.env.example
+*.log
+*.zip
+_backup*/

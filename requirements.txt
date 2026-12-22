@@ -1,0 +1,6 @@
+numpy
+# train_tsc.py and test_train.py:
+torch
+transformers
+datasets
+nvidia-ml-py
